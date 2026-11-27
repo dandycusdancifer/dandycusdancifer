@@ -1,6 +1,6 @@
 ## Salutations 
 
-<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=7c0e24&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=pollen given&color=7c0e24&style=bold" />
 </a>
 <img width="1280" height="26" alt="tumblr_a0434ed8ffb66a5501009256a790cb3f_650934c2_1280" src="https://github.com/user-attachments/assets/2e784a56-f8d0-4341-85c4-b21c9028f1b9" />
 <img width="1280" height="26" alt="tumblr_efeeb9ebaab58b7c10aec30fc9c5185d_f8d10a7d_1280" src="https://github.com/user-attachments/assets/59989b2b-2442-4de8-91f2-3abe201e523e" />
