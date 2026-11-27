@@ -1,9 +1,10 @@
 ## Salutations 
 
 <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=7c0e24&style=bold" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=7c0e24&style=bold" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=763a0d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+</a> <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=4c6525&style=bold" />
+
 <img width="1280" height="26" alt="tumblr_a0434ed8ffb66a5501009256a790cb3f_650934c2_1280" src="https://github.com/user-attachments/assets/2e784a56-f8d0-4341-85c4-b21c9028f1b9" />
 <img width="1280" height="26" alt="tumblr_efeeb9ebaab58b7c10aec30fc9c5185d_f8d10a7d_1280" src="https://github.com/user-attachments/assets/59989b2b-2442-4de8-91f2-3abe201e523e" />
 <img width="1280" height="26" alt="tumblr_ae3957010e621a8f0177000d973e213f_289d5876_1280" src="https://github.com/user-attachments/assets/5c6b4080-4cfd-4679-9f41-c18c9f5b2130" />
