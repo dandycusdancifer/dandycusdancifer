@@ -7,8 +7,18 @@
 </a> <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=4234b7&style=bold" /> <img width="1280" height="26" alt="tumblr_99715091810fde0c3aa134e3397832bc_2f1a4bde_1280" src="https://github.com/user-attachments/assets/80b146a4-1844-44ae-ab4a-7c87795dbfec" />
 </a> <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=551a6a&style=bold" /> <img width="1280" height="26" alt="tumblr_94977e7a11e5b6d88f195e0f2a38e735_058c343c_1280" src="https://github.com/user-attachments/assets/ca29385a-b05a-4c9e-9e8b-334b1a6b6d78" />
 
-
-
-
-
-
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
+<img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" />
