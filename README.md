@@ -1,5 +1,5 @@
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cursive+Code&pause=1000&color=F70000&center=true&width=435&lines=I+will+choose+you+every+second.;I+will+have+you+every+second.;I+will+hunt+you+every+second.;I+need+you+every+second.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cursive&pause=1000&color=F70000&center=true&width=435&lines=I+will+choose+you+every+second.;I+will+have+you+every+second.;I+will+hunt+you+every+second.;I+need+you+every+second.)](https://git.io/typing-svg)
 <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=7c0e24&style=bold" /> <img width="1280" height="26" alt="tumblr_a0434ed8ffb66a5501009256a790cb3f_650934c2_1280" src="https://github.com/user-attachments/assets/2e784a56-f8d0-4341-85c4-b21c9028f1b9" />
 <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=763a0d&style=bold" /> <img width="1280" height="26" alt="tumblr_efeeb9ebaab58b7c10aec30fc9c5185d_f8d10a7d_1280" src="https://github.com/user-attachments/assets/59989b2b-2442-4de8-91f2-3abe201e523e" />
 <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=a1780d&style=bold" /> <img width="1280" height="26" alt="tumblr_ae3957010e621a8f0177000d973e213f_289d5876_1280" src="https://github.com/user-attachments/assets/5c6b4080-4cfd-4679-9f41-c18c9f5b2130" />
