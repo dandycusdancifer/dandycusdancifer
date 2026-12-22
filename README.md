@@ -8,5 +8,6 @@
 
   <img width="2048" height="2048" alt="Untitled266_20261218061126" src="https://github.com/user-attachments/assets/cd0e34b1-2af1-423b-af2d-819e79999d4e" />
 
-  <details><summary> &nbsp;&nbsp; $\text{\small\it\color{#f4f4f3}Feels like Ecstacy!}$ </summary><br>  DNI : coalcarolynne (snowyrescue) , maggot , BobetteStar (domo's friend + my ex friend) , PupyCorn , Dandyzworldyuri .
+  <details><summary> &nbsp;&nbsp; $\text{\small\it\color{#f4f4f3}DNI}$ </summary><br> basic dni stuff, p###philes , z##philes , under 13 , weirdos , 
+  Honorable mentions : coalcarolynne (snowyrescue) , maggot , BobetteStar (domo's friend + my ex friend) , PupyCorn , Dandyzworldyuri .
 
