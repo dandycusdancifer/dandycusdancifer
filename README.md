@@ -10,6 +10,7 @@
 
   <div align="center">
 </details>
+  <details>
 <summary>  &nbsp;&nbsp; <img width="20" height="20" alt="7caf2fda" src="https://github.com/user-attachments/assets/6a652243-2c02-4560-ba07-f3fe34872e11" />
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
