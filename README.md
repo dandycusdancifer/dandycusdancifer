@@ -30,7 +30,7 @@ $\text{\small\it\color{#7f7f7f} Racists, Fascists, Nazis. Self explanatory.}$
 $\text{\small\it\color{#A5a5a5} coalcarolynne, coal-irl, snowyrescue, domo.}$
 
 $\text{\small\it\color{#B4b4b4}Dandyzworldyuri, Pawlickk, asperzko}$
-$\text{\small\it\color{#B4b4b4}maggot, Pupycorn, BobetteStar, Bloodkissed.}
+$\text{\small\it\color{#B4b4b4}maggot, Pupycorn, BobetteStar, Bloodkissed.}$
 
 $\text{\small\it\color{#b8b8b8}People who make a doc over something}$
 $\text{\small\it\color{#b8b8b8}that's not even worth it of exposing.}$
