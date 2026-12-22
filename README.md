@@ -4,7 +4,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=dandycusdancifer&label=✿&color=8A8A8A&style=bold" /> 
 
-  $\color{#4a4a4a}{\text{ᯓᡣ𐭩ִ-݁₊-⊹}}$
+ <div align="center"> $\color{#b8b8b8}{\text{ᯓᡣ𐭩ִ-݁₊-⊹}}$
 
   <img width="2048" height="2048" alt="Untitled266_20261218061126" src="https://github.com/user-attachments/assets/cd0e34b1-2af1-423b-af2d-819e79999d4e" />
 
