@@ -8,6 +8,28 @@ ok<img width="1000" height="80" alt="tumblr_4bcdd94fc0f50ea35549ff112bc6ac9b_e24
 
   <img width="2048" height="2048" alt="Untitled266_20261218061126" src="https://github.com/user-attachments/assets/cd0e34b1-2af1-423b-af2d-819e79999d4e" />
 
-  <details><summary> &nbsp;&nbsp; $\text{\small\it\color{#f4f4f3}DNI}$ </summary><br> Basic DNI,
- Honorable mentions : coalcarolynne (snowyrescue) , maggot , BobetteStar (domo's friend + my ex friend) , PupyCorn , Dandyzworldyuri .
+  <div align="center">
+</details>
+<details>
+<summary>  &nbsp;&nbsp; <img width="20" height="20" alt="7caf2fda" src="https://github.com/user-attachments/assets/6a652243-2c02-4560-ba07-f3fe34872e11" />
+&nbsp;&nbsp; $\text{\small\it\color{#ffdb4f}DNI}$ </summary><br>
+
+
+$\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. $
+
+$\text{\small\it\color{#f4b2bc}People who roleplays instantly and says it's just them being a fictionkin, ;-;}$
+
+$\text{\small\it\color{#f4b2bc}People who's friends with someone problematic or controversial.}$
+
+$\text{\small\it\color{#f4b2bc} People who just says the n word and not hard r then excuses it as them being one of the black people because they didn't said the r part. Self explanatory.}$
+
+$\text{\small\it\color{#f4b2bc} coalcarolynne, coal-irl , snowyrescue, domo.}$
+
+$\text{\small\it\color{#f4b2bc}Dandyzworldyuri, Pawlickk, asperzko, maggot, PupyCorn}$
+
+$\text{\small\it\color{#f4b2bc}People who make a doc over something that's not even worth it of exposing.}$
+
+$\text{\small\it\color{#f4b2bc}People that's clingy in general.}$
+
+  </details>
 
