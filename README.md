@@ -16,9 +16,11 @@
 
 $\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
 
-$\text{\small\it\color{#f4f4f4}People who roleplays instantly and says it's just them being a fictionkin, ;-;}$
+$\text{\small\it\color{#f4f4f4}People who roleplays instantly}$
+$\text{\small\it\color{#f4f4f4}and says it's just them being a fictionkin, ;-;}$
 
-$\text{\small\it\color{#f9f9f9}People who's friends with someone problematic or controversial.}$
+$\text{\small\it\color{#f9f9f9}People who's friends with someone.}$
+$\text{\small\it\color{#f9f9f9}problematic or controversial.}$
 
 $\text{\small\it\color{#7f7f7f} People who just says the n word and not hard r then excuses it as them being one of the black people because they didn't said the r part. Self explanatory.}$
 
