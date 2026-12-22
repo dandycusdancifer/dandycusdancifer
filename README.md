@@ -14,12 +14,12 @@
 <summary>  &nbsp;&nbsp; <img width="20" height="20" alt="tumblr_e95f85bedf693ab31409252a76e31d75_3913c96c_400" src="https://github.com/user-attachments/assets/feec7270-3f47-4d7d-b551-67ccdd52b4e7" />
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
-$\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14}$
-$\text{\small\it\color{#ffffff}people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
+$\text{\small\it\color{#kkkkkk}Pedophiles, Zoophiles, Under 14}$
+$\text{\small\it\color{#kkkkkk}people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
 
 
-$\text{\small\it\color{#f4f4f4}People who roleplays instantly}$
-$\text{\small\it\color{#f4f4f4}and says it's just them being a fictionkin, ;-;}$
+$\text{\small\it\color{#848484}People who roleplays instantly}$
+$\text{\small\it\color{#848484}and says it's just them being a fictionkin, ;-;}$
 
 $\text{\small\it\color{#9f9f9f}People who's friends with someone.}$
 $\text{\small\it\color{#9f9f9f}problematic or controversial.}$
