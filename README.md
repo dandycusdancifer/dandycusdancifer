@@ -11,18 +11,19 @@
   <div align="center">
 </details>
   <details>
-<summary>  &nbsp;&nbsp; <img width="20" height="20" alt="7caf2fda" src="https://github.com/user-attachments/assets/6a652243-2c02-4560-ba07-f3fe34872e11" />
+<summary>  &nbsp;&nbsp; <img width="20" height="20" alt="7caf2fda" src=<img width="95" height="58" alt="tumblr_19f9a0cb28db1e3cb9e1d31bd1400af7_7ae27a7d_100" src="https://github.com/user-attachments/assets/fe912be2-b487-4788-9863-35134f8502f7" />
+ />
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
 $\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
 
-$\text{\small\it\color{#f4b2bc}People who roleplays instantly and says it's just them being a fictionkin, ;-;}$
+$\text{\small\it\color{#f4f4f4}People who roleplays instantly and says it's just them being a fictionkin, ;-;}$
 
-$\text{\small\it\color{#f4b2bc}People who's friends with someone problematic or controversial.}$
+$\text{\small\it\color{#f9f9f9}People who's friends with someone problematic or controversial.}$
 
-$\text{\small\it\color{#f4b2bc} People who just says the n word and not hard r then excuses it as them being one of the black people because they didn't said the r part. Self explanatory.}$
+$\text{\small\it\color{#7f7f7f} People who just says the n word and not hard r then excuses it as them being one of the black people because they didn't said the r part. Self explanatory.}$
 
-$\text{\small\it\color{#f4b2bc} coalcarolynne, coal-irl , snowyrescue, domo.}$
+$\text{\small\it\color{#A5a5a5} coalcarolynne, coal-irl , snowyrescue, domo.}$
 
 $\text{\small\it\color{#f4b2bc}Dandyzworldyuri, Pawlickk, asperzko, maggot, PupyCorn}$
 
