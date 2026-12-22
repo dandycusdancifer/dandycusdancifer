@@ -30,7 +30,8 @@ $\text{\small\it\color{#A5a5a5} coalcarolynne, coal-irl , snowyrescue, domo.}$
 
 $\text{\small\it\color{#B4b4b4}Dandyzworldyuri, Pawlickk, asperzko, maggot, PupyCorn}$
 
-$\text{\small\it\color{#f4b2bc}People who make a doc over something that's not even worth it of exposing.}$
+$\text{\small\it\color{#f4f4f4}People who make a doc over something}$
+$\text{\small\it\color{#f4f4f4}that's not even worth it of exposing.}$
 
 $\text{\small\it\color{#fpfpfp}People that's clingy in general.}$
 
