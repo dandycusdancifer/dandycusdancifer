@@ -14,8 +14,8 @@
 <summary>  &nbsp;&nbsp; <img width="20" height="20" alt="tumblr_e95f85bedf693ab31409252a76e31d75_3913c96c_400" src="https://github.com/user-attachments/assets/feec7270-3f47-4d7d-b551-67ccdd52b4e7" />
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
-$\text{\small\it\color{#kkkkkk}Pedophiles, Zoophiles, Under 14}$
-$\text{\small\it\color{#kkkkkk}people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
+$\text{\small\it\color{#606060}Pedophiles, Zoophiles, Under 14}$
+$\text{\small\it\color{#606060}people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
 
 
 $\text{\small\it\color{#848484}People who roleplays instantly}$
@@ -33,7 +33,7 @@ $\text{\small\it\color{#B4b4b4}Dandyzworldyuri, Pawlickk, asperzko, maggot, Pupy
 $\text{\small\it\color{#b8b8b8}People who make a doc over something}$
 $\text{\small\it\color{#b8b8b8}that's not even worth it of exposing.}$
 
-$\text{\small\it\color{#fpfpfp}People that's clingy in general.}$
+$\text{\small\it\color{#646464}People that's clingy in general.}$
 
   </details>
 
