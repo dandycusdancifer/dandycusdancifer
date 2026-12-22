@@ -21,8 +21,8 @@ $\text{\small\it\color{#ffffff}people HIGHLY DNI, overly rude people, and people
 $\text{\small\it\color{#f4f4f4}People who roleplays instantly}$
 $\text{\small\it\color{#f4f4f4}and says it's just them being a fictionkin, ;-;}$
 
-$\text{\small\it\color{#f9f9f9}People who's friends with someone.}$
-$\text{\small\it\color{#f9f9f9}problematic or controversial.}$
+$\text{\small\it\color{#9f9f9f}People who's friends with someone.}$
+$\text{\small\it\color{#9f9f9f}problematic or controversial.}$
 
 $\text{\small\it\color{#7f7f7f} Racists, Fascists, Nazis. Self explanatory.}$
 
@@ -30,8 +30,8 @@ $\text{\small\it\color{#A5a5a5} coalcarolynne, coal-irl , snowyrescue, domo.}$
 
 $\text{\small\it\color{#B4b4b4}Dandyzworldyuri, Pawlickk, asperzko, maggot, PupyCorn}$
 
-$\text{\small\it\color{#f4f4f4}People who make a doc over something}$
-$\text{\small\it\color{#f4f4f4}that's not even worth it of exposing.}$
+$\text{\small\it\color{#b8b8b8}People who make a doc over something}$
+$\text{\small\it\color{#b8b8b8}that's not even worth it of exposing.}$
 
 $\text{\small\it\color{#fpfpfp}People that's clingy in general.}$
 
