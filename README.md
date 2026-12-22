@@ -35,5 +35,10 @@ $\text{\small\it\color{#b8b8b8}that's not even worth it of exposing.}$
 
 $\text{\small\it\color{#646464}People that's clingy in general.}$
 
+$\text{\small\it\color{#4a4a4a}People who just befriends}$
+$\text{\small\it\color{#4a4a4a}to get closer to my popular}$
+$\text{\small\it\color{#4a4a4a}friends.}$
+
+
   </details>
 
