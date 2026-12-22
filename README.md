@@ -11,8 +11,7 @@
   <div align="center">
 </details>
   <details>
-<summary>  &nbsp;&nbsp; <img width="20" height="20" alt= src=<img width="95" height="58" alt="tumblr_19f9a0cb28db1e3cb9e1d31bd1400af7_7ae27a7d_100" src="https://github.com/user-attachments/assets/fe912be2-b487-4788-9863-35134f8502f7" />
- />
+<summary>  &nbsp;&nbsp; <img width="400" height="352" alt="tumblr_e95f85bedf693ab31409252a76e31d75_3913c96c_400" src="https://github.com/user-attachments/assets/feec7270-3f47-4d7d-b551-67ccdd52b4e7" />
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
 $\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
