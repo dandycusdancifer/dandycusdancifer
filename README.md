@@ -1,4 +1,4 @@
-ok<img width="1000" height="80" alt="tumblr_4bcdd94fc0f50ea35549ff112bc6ac9b_e247a1ae_1280" src="https://github.com/user-attachments/assets/94bd4a0a-ea6f-431c-84bf-e64ca54aa682" />
+<img width="1000" height="80" alt="tumblr_4bcdd94fc0f50ea35549ff112bc6ac9b_e247a1ae_1280" src="https://github.com/user-attachments/assets/94bd4a0a-ea6f-431c-84bf-e64ca54aa682" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Mogra&size=30&duration=200&pause=1000&color=FFFFFF&center=true&width=435&lines=Less+than+three+!;You+love+me+!;Typing+out+my+fantasy+!;Meet+me+here+on+IRC+!;+L+O+L+O+L+!;Less+than+three+!;O+M+G+!;Love+computer+fantasy+!;Meet+me+here+on+IRC+!;+L+O+L+O+L+!)](https://git.io/typing-svg)
 
@@ -10,12 +10,10 @@ ok<img width="1000" height="80" alt="tumblr_4bcdd94fc0f50ea35549ff112bc6ac9b_e24
 
   <div align="center">
 </details>
-<details>
 <summary>  &nbsp;&nbsp; <img width="20" height="20" alt="7caf2fda" src="https://github.com/user-attachments/assets/6a652243-2c02-4560-ba07-f3fe34872e11" />
-&nbsp;&nbsp; $\text{\small\it\color{#ffdb4f}DNI}$ </summary><br>
+&nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
-
-$\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. $
+$\text{\small\it\color{#ffffff}Pedophiles, Zoophiles, Under 14 people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
 
 $\text{\small\it\color{#f4b2bc}People who roleplays instantly and says it's just them being a fictionkin, ;-;}$
 
