@@ -17,8 +17,8 @@
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}DNI}$ </summary><br>
 
 $\text{\small\it\color{#606060}Pedophiles, Zoophiles, Under 14}$
-$\text{\small\it\color{#606060}people HIGHLY DNI, overly rude people, and people who have a typing quirk. }$
-
+$\text{\small\it\color{#606060}people HIGHLY DNI, overly rude people, and }$
+$\text{\small\it\color{#606060}people who can't handle a joke.}$
 
 $\text{\small\it\color{#848484}People who roleplays instantly}$
 $\text{\small\it\color{#848484}and says it's just them being a fictionkin, ;-;}$
