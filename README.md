@@ -48,7 +48,7 @@ $\text{\small\it\color{#4a4a4a}friends.}$
 <div align="center">
 </details>
   <details>
-<summary>  &nbsp;&nbsp; <img width="109" height="100" alt="tumblr_e45b73ab8e00df2c4713703c7df19ddd_9f266220_250 gif" src="https://github.com/user-attachments/assets/7a4e99e8-7ef1-43bd-97b9-3d1350f37e4f" />
+<summary>  &nbsp;&nbsp; <img width="20" height="20" alt="tumblr_e45b73ab8e00df2c4713703c7df19ddd_9f266220_250 gif" src="https://github.com/user-attachments/assets/7a4e99e8-7ef1-43bd-97b9-3d1350f37e4f" />
 
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}NOMINATIONS}$ </summary><br>
 
