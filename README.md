@@ -53,4 +53,6 @@ $\text{\small\it\color{#4a4a4a}friends.}$
 &nbsp;&nbsp; $\text{\small\it\color{#8a8a8a}NOMINATIONS}$ </summary><br>
 
 <img width="720" height="76" alt="IMG_20261227_181752" src="https://github.com/user-attachments/assets/1719a8d5-4a7b-4916-988a-d11fb8b3341d" />
+<img width="448" height="212" alt="IMG_20261230_012346" src="https://github.com/user-attachments/assets/afa83203-f114-4293-9a6d-0f0de9066e15" />
+
 
